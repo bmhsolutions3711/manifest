@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-11-27T21:17:07Z",
+  "updated_at": "2026-11-29T20:26:01Z",
   "briefings": [
+    {
+      "id": "2026-11-29-sunday",
+      "date": "2026-11-29",
+      "type": "sunday",
+      "title": "AI Weekly Deep Dive \u2014 week of Sun, Nov 29 2026 ET",
+      "summary": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5 \u2014 Hugging Face Blog",
+      "file": "briefings/2026-11-29-sunday.md"
+    },
     {
       "id": "2026-11-27-weekday",
       "date": "2026-11-27",
