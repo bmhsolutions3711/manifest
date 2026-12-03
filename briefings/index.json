@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-02T10:52:42Z",
+  "updated_at": "2026-12-03T15:03:05Z",
   "briefings": [
+    {
+      "id": "2026-12-03-weekday",
+      "date": "2026-12-03",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Thu, Dec 3 2026 ET",
+      "summary": "Intuit and OpenAI build NightFalcon to secure complex workflows \u2014 OpenAI Blog",
+      "file": "briefings/2026-12-03-weekday.md"
+    },
     {
       "id": "2026-12-02-weekday",
       "date": "2026-12-02",
