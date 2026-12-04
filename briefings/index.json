@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-03T15:03:05Z",
+  "updated_at": "2026-12-04T20:50:25Z",
   "briefings": [
+    {
+      "id": "2026-12-04-weekday",
+      "date": "2026-12-04",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Fri, Dec 4 2026 ET",
+      "summary": "Expanding AI access for California\u2019s public servants \u2014 OpenAI Blog",
+      "file": "briefings/2026-12-04-weekday.md"
+    },
     {
       "id": "2026-12-03-weekday",
       "date": "2026-12-03",
