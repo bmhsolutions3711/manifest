@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-04T20:50:25Z",
+  "updated_at": "2026-12-06T20:23:34Z",
   "briefings": [
+    {
+      "id": "2026-12-06-sunday",
+      "date": "2026-12-06",
+      "type": "sunday",
+      "title": "AI Weekly Deep Dive \u2014 week of Sun, Dec 6 2026 ET",
+      "summary": "Joint statement from OpenAI and Anthropic on recent advances in cryptography \u2014 OpenAI Blog",
+      "file": "briefings/2026-12-06-sunday.md"
+    },
     {
       "id": "2026-12-04-weekday",
       "date": "2026-12-04",
