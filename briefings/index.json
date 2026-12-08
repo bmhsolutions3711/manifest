@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-08T01:59:33Z",
+  "updated_at": "2026-12-08T23:33:03Z",
   "briefings": [
+    {
+      "id": "2026-12-08-weekday",
+      "date": "2026-12-08",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Tue, Dec 8 2026 ET",
+      "summary": "SPECTER3: Embeddings for scientific search and patent retrieval \u2014 Hugging Face Blog",
+      "file": "briefings/2026-12-08-weekday.md"
+    },
     {
       "id": "2026-12-07-weekday",
       "date": "2026-12-07",
