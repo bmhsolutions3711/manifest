@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-06T20:23:34Z",
+  "updated_at": "2026-12-08T01:59:33Z",
   "briefings": [
+    {
+      "id": "2026-12-07-weekday",
+      "date": "2026-12-07",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Mon, Dec 7 2026 ET",
+      "summary": "Harness Adapters for All, Now! \u2014 Hugging Face Blog",
+      "file": "briefings/2026-12-07-weekday.md"
+    },
     {
       "id": "2026-12-06-sunday",
       "date": "2026-12-06",
