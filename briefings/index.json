@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-10T03:01:18Z",
+  "updated_at": "2026-12-11T05:52:03Z",
   "briefings": [
+    {
+      "id": "2026-12-11-weekday",
+      "date": "2026-12-11",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Fri, Dec 11 2026 ET",
+      "summary": "The Open Data Behind Nemotron Models \u2014 Hugging Face Blog",
+      "file": "briefings/2026-12-11-weekday.md"
+    },
     {
       "id": "2026-12-09-weekday",
       "date": "2026-12-09",
