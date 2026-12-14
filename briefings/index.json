@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-12T05:52:29Z",
+  "updated_at": "2026-12-14T03:43:30Z",
   "briefings": [
+    {
+      "id": "2026-12-13-sunday",
+      "date": "2026-12-13",
+      "type": "sunday",
+      "title": "AI Weekly Deep Dive \u2014 week of Sun, Dec 13 2026 ET",
+      "summary": "Introducing GPT\u20116.3 Astra \u2014 OpenAI Blog",
+      "file": "briefings/2026-12-13-sunday.md"
+    },
     {
       "id": "2026-12-12-weekday",
       "date": "2026-12-12",
