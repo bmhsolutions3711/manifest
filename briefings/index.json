@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-14T03:43:30Z",
+  "updated_at": "2026-12-15T10:03:57Z",
   "briefings": [
+    {
+      "id": "2026-12-15-weekday",
+      "date": "2026-12-15",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Tue, Dec 15 2026 ET",
+      "summary": "Programmatic Inference: Compiling Requests into Self-Verifying Programs \u2014 Hugging Face Blog",
+      "file": "briefings/2026-12-15-weekday.md"
+    },
     {
       "id": "2026-12-13-sunday",
       "date": "2026-12-13",
