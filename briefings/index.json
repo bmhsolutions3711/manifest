@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-15T10:03:57Z",
+  "updated_at": "2026-12-16T05:56:48Z",
   "briefings": [
+    {
+      "id": "2026-12-16-weekday",
+      "date": "2026-12-16",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Wed, Dec 16 2026 ET",
+      "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs \u2014 Hugging Face Blog",
+      "file": "briefings/2026-12-16-weekday.md"
+    },
     {
       "id": "2026-12-15-weekday",
       "date": "2026-12-15",
