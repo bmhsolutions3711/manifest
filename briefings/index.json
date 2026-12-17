@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-16T21:03:50Z",
+  "updated_at": "2026-12-17T17:55:09Z",
   "briefings": [
+    {
+      "id": "2026-12-17-weekday",
+      "date": "2026-12-17",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Thu, Dec 17 2026 ET",
+      "summary": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch \u2014 Hugging Face Blog",
+      "file": "briefings/2026-12-17-weekday.md"
+    },
     {
       "id": "2026-12-16-weekday",
       "date": "2026-12-16",
