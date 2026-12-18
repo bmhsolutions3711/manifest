@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-17T17:55:09Z",
+  "updated_at": "2026-12-18T17:42:49Z",
   "briefings": [
+    {
+      "id": "2026-12-18-weekday",
+      "date": "2026-12-18",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Fri, Dec 18 2026 ET",
+      "summary": "How we built Intelligent UI in ChatGPT \u2014 OpenAI Blog",
+      "file": "briefings/2026-12-18-weekday.md"
+    },
     {
       "id": "2026-12-17-weekday",
       "date": "2026-12-17",
