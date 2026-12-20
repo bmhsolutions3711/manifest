@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-18T17:42:49Z",
+  "updated_at": "2026-12-20T17:14:50Z",
   "briefings": [
+    {
+      "id": "2026-12-20-sunday",
+      "date": "2026-12-20",
+      "type": "sunday",
+      "title": "AI Weekly Deep Dive \u2014 week of Sun, Dec 20 2026 ET",
+      "summary": "Staying in the loop: Measuring human oversight of agent-mediated AI research \u2014 OpenAI Blog",
+      "file": "briefings/2026-12-20-sunday.md"
+    },
     {
       "id": "2026-12-18-weekday",
       "date": "2026-12-18",
