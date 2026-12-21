@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-20T17:14:50Z",
+  "updated_at": "2026-12-21T21:03:05Z",
   "briefings": [
+    {
+      "id": "2026-12-21-weekday",
+      "date": "2026-12-21",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Mon, Dec 21 2026 ET",
+      "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters \u2014 Hugging Face Blog",
+      "file": "briefings/2026-12-21-weekday.md"
+    },
     {
       "id": "2026-12-20-sunday",
       "date": "2026-12-20",
