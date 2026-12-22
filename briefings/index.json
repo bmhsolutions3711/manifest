@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-21T21:03:05Z",
+  "updated_at": "2026-12-22T19:19:28Z",
   "briefings": [
+    {
+      "id": "2026-12-22-weekday",
+      "date": "2026-12-22",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Tue, Dec 22 2026 ET",
+      "summary": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra \u2014 OpenAI Blog",
+      "file": "briefings/2026-12-22-weekday.md"
+    },
     {
       "id": "2026-12-21-weekday",
       "date": "2026-12-21",
