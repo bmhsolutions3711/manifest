@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-23T18:59:08Z",
+  "updated_at": "2026-12-24T18:44:12Z",
   "briefings": [
+    {
+      "id": "2026-12-24-weekday",
+      "date": "2026-12-24",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Thu, Dec 24 2026 ET",
+      "summary": "Animating worlds \u2014 OpenAI Blog",
+      "file": "briefings/2026-12-24-weekday.md"
+    },
     {
       "id": "2026-12-23-weekday",
       "date": "2026-12-23",
