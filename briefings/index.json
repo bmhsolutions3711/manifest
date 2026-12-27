@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-25T18:43:19Z",
+  "updated_at": "2026-12-27T17:59:56Z",
   "briefings": [
+    {
+      "id": "2026-12-27-sunday",
+      "date": "2026-12-27",
+      "type": "sunday",
+      "title": "AI Weekly Deep Dive \u2014 week of Sun, Dec 27 2026 ET",
+      "summary": "Do AI Models Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO \u2014 Latent Space",
+      "file": "briefings/2026-12-27-sunday.md"
+    },
     {
       "id": "2026-12-25-weekday",
       "date": "2026-12-25",
