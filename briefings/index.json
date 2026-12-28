@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-27T17:59:56Z",
+  "updated_at": "2026-12-28T22:28:12Z",
   "briefings": [
+    {
+      "id": "2026-12-28-weekday",
+      "date": "2026-12-28",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Mon, Dec 28 2026 ET",
+      "summary": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds \u2014 Latent Space",
+      "file": "briefings/2026-12-28-weekday.md"
+    },
     {
       "id": "2026-12-27-sunday",
       "date": "2026-12-27",
