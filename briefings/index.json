@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-28T22:28:12Z",
+  "updated_at": "2026-12-29T19:57:31Z",
   "briefings": [
+    {
+      "id": "2026-12-29-weekday",
+      "date": "2026-12-29",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Tue, Dec 29 2026 ET",
+      "summary": "[AINews] #DeClaude \u2014 Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion \u2014 Latent Space",
+      "file": "briefings/2026-12-29-weekday.md"
+    },
     {
       "id": "2026-12-28-weekday",
       "date": "2026-12-28",
