@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-29T19:57:31Z",
+  "updated_at": "2026-12-30T23:36:21Z",
   "briefings": [
+    {
+      "id": "2026-12-30-weekday",
+      "date": "2026-12-30",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Wed, Dec 30 2026 ET",
+      "summary": "Dedicated cryptanalysis safeguards for Gemini \u2014 Google DeepMind Blog",
+      "file": "briefings/2026-12-30-weekday.md"
+    },
     {
       "id": "2026-12-29-weekday",
       "date": "2026-12-29",
