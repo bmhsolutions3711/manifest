@@ -1,7 +1,15 @@
 {
   "timezone": "America/New_York",
-  "updated_at": "2026-12-30T23:36:21Z",
+  "updated_at": "2026-12-31T19:50:28Z",
   "briefings": [
+    {
+      "id": "2026-12-31-weekday",
+      "date": "2026-12-31",
+      "type": "weekday",
+      "title": "AI Brief \u2014 Thu, Dec 31 2026 ET",
+      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data \u2014 Hugging Face Blog",
+      "file": "briefings/2026-12-31-weekday.md"
+    },
     {
       "id": "2026-12-30-weekday",
       "date": "2026-12-30",
